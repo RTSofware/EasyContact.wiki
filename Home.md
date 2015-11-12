@@ -8,5 +8,5 @@
 
 4º Estimación en Horas: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFdXFOa1VnLWpWUWc/view?usp=sharing)
 
-Tabla de Planificación de Horas: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFd0dXZHRwSk56bWc/view?usp=sharing)
+Tabla de Planificación de Horas: [Ver](https://sites.google.com/site/rtsoftwarecr/proyectos/easycontact/planificacion.xlsx?attredirects=0&d=1)
 
