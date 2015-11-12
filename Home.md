@@ -1,10 +1,12 @@
-Bienvenido a la Wiki de EasyContact!!!
+¡¡¡Bienvenido a la Wiki de EasyContact!!!
 
-Desarrollo de la Aplicación: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFMU1Ja3J5V2Z2MkU/view?usp=sharing)
+1º Desarrollo de la Aplicación: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFMU1Ja3J5V2Z2MkU/view?usp=sharing)
 
-Requisitos del Sistema: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFUlBpRzgzTFl3eDg/view?usp=sharing)
+2º Requisitos del Sistema: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFUlBpRzgzTFl3eDg/view?usp=sharing)
 
-Planificación en Horas: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFaHUxa1FXek5ZcGs/view?usp=sharing)
+3º Planificación en Horas: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFaHUxa1FXek5ZcGs/view?usp=sharing)
 
+4º Estimación en Horas: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFdXFOa1VnLWpWUWc/view?usp=sharing)
 
+Tabla de Planificación de Horas: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFd0dXZHRwSk56bWc/view?usp=sharing)
 
