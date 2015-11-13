@@ -12,3 +12,5 @@ Tabla de Planificación de Horas: [Ver](https://sites.google.com/site/rtsoftware
 
 Diagramas: [Ver](https://drive.google.com/folderview?id=0B7YIP0GvULHFNnZxR05MSFhoY28&usp=sharing)
 
+Capturas de la Aplicación: [Ver](https://drive.google.com/folderview?id=0B7YIP0GvULHFY2VwLXB3ekN1bDA&usp=sharing)
+
