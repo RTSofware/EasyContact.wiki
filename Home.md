@@ -2,7 +2,7 @@
 
 1º Desarrollo de la Aplicación: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFMU1Ja3J5V2Z2MkU/view?usp=sharing)
 
-2º Requisitos del Sistema: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFUlBpRzgzTFl3eDg/view?usp=sharing)
+2º Requisitos del Sistema: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFdU1JQzNUbzJKVDg/view?usp=sharing)
 
 3º Planificación en Horas: [Ver](https://drive.google.com/file/d/0B7YIP0GvULHFaHUxa1FXek5ZcGs/view?usp=sharing)
 
