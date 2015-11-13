@@ -10,3 +10,5 @@
 
 Tabla de Planificación de Horas: [Ver](https://sites.google.com/site/rtsoftwarecr/proyectos/easycontact/planificacion.xlsx?attredirects=0&d=1)
 
+Diagramas: [Ver](https://drive.google.com/folderview?id=0B7YIP0GvULHFNnZxR05MSFhoY28&usp=sharing)
+
